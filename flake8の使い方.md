@@ -1,5 +1,10 @@
+http://flake8.readthedocs.io/en/latest/index.html
+
 ## install
 
+```
+$ pip install flake8
+```
 
 ## ignore
 
