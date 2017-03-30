@@ -1,1 +1,5 @@
-https://github.com/davidhalter/jedi
+* [jedi](https://github.com/davidhalter/jedi)
+* [jedi-vim](https://github.com/davidhalter/jedi-vim)
+* [vim-virtualenv](https://github.com/jmcantrell/vim-virtualenv)
+* [python-client](https://github.com/neovim/python-client)
+* [deoplete](https://github.com/Shougo/deoplete.nvim)
