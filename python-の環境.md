@@ -22,3 +22,26 @@
 * direnv
 * pip-tools
 * pyenv-virtualenv
+
+---
+
+```
+pyenv install -s 2.7.13
+```
+
+```
+virtualenv env
+source env/bin/activate
+```
+
+```
+direnv allow
+```
+
+```
+pip install -r requirements.txt
+```
+
+```
+pip-sync requirements.txt requirements.dev.txt
+```
