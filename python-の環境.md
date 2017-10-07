@@ -78,3 +78,29 @@ if direnv {
   }
 }
 ```
+
+---
+
+```
+if install_ansible {
+  if use_pyenv {
+    input python_version
+    pyenv install -s $python_version
+    pyenv local $python_version
+    pyenv shell $python_version
+  }
+  pip install --upgrade pip
+  if use_virtualenv {
+    pip install virtualenv
+    virtualenv env
+    source env/bin/activate
+  }
+  if use_pip_tools {
+    pip install pip-tools
+    pip-compile requirements.in
+    pip-sync requirements.txt
+  } else {
+    pip install -r requirements.txt
+  }
+}
+```
